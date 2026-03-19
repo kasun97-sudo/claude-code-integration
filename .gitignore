@@ -1,0 +1,5 @@
+ignore-constants/
+# images/
+node_modules/
+.early.coverage
+.env
